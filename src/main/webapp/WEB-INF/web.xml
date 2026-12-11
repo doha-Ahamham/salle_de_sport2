@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns:xsi="http://w3.org"
+         xmlns="https://jakarta.ee"
+         xsi:schemaLocation="https://jakarta.ee https://jakarta.ee/web-app_5_0.xsd"
+         version="5.0">
+
+  <display-name>salle_de_sport</display-name>
+
+  <welcome-file-list>
+    <welcome-file>index.jsp</welcome-file>
+  </welcome-file-list>
+
+  <error-page>
+    <error-code>404</error-code>
+    <location>/WEB-INF/erreur404.jsp</location>
+  </error-page>
+
+  <error-page>
+    <error-code>500</error-code>
+    <location>/WEB-INF/erreur500.jsp</location>
+  </error-page>
+    <resource-ref>
+    <description>Pool de connexions MySQL</description>
+    <res-ref-name>jdbc/sallesportDB</res-ref-name>
+    <res-type>javax.sql.DataSource</res-type>
+    <res-auth>Container</res-auth>
+  </resource-ref>
+  
+
+</web-app>
